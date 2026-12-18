@@ -21,8 +21,6 @@
 
 <br>
 
-**in the works:** Kubernetes-native QUIC load balancer built on eBPF/XDP
-
 </div>
 
 <br>
