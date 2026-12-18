@@ -1,25 +1,28 @@
 <p align="center">
-  <img src="xy_glass.png" width="300" alt="M. Oleksy Engineering Office logo">
+  <img src="https://raw.githubusercontent.com/olexy-labs/.github/main/profile/xy_quad.png" width="260" alt="M. Oleksy Engineering Office logo">
 </p>
 
 <h3 align="center">M. Oleksy Engineering Office</h3>
 <p align="center"><i>tools I wish existed, so I built them</i></p>
-<p align="center"><sub>logo rendered with <a href="https://github.com/olexy-labs/rembrandt">rembrandt</a></sub></p>
+<p align="center"><sub>logo rendered with <a href="https://github.com/olexy-labs/rembrandt">rembrandt</a> · quadtree mode</sub></p>
 
 <br>
 
 <div align="center">
 
-| project | what it does | area | lang |
-|:--|:--|:--|:--|
-| **[heron](https://github.com/olexy-labs/heron)** | Network monitoring & observability for Kubernetes apps | infra | `C` |
-| **[freya](https://github.com/olexy-labs/freya)** | Port-forwarding to anything inside your cluster | infra | `Go` |
-| **[aircargo](https://github.com/olexy-labs/aircargo)** | On-the-fly file transfer | tools | `Python` |
-| **[horario](https://github.com/olexy-labs/horario)** | Interactive calendar to plan your week | tools | `JS` |
-| **[rembrandt](https://github.com/olexy-labs/rembrandt)** | Chiaroscuro ASCII & mosaic art engine | creative | `Python` |
-| **[sauron](https://github.com/olexy-labs/sauron)** | Eye-tracking for sim games | creative | `Python` |
+| project | what it does |
+|:--|:--|
+| **[heron](https://github.com/olexy-labs/heron)** `C` | Network monitoring & observability for Kubernetes apps |
+| **[freya](https://github.com/olexy-labs/freya)** `Go` | Port-forwarding to anything inside your cluster |
+| **[aircargo](https://github.com/olexy-labs/aircargo)** `Python` | On-the-fly file transfer |
+| **[horario](https://github.com/olexy-labs/horario)** | Interactive calendar to plan your week |
+| **[rembrandt](https://github.com/olexy-labs/rembrandt)** `Python` | Chiaroscuro ASCII & mosaic art engine |
+| **[sauron](https://github.com/olexy-labs/sauron)** `Python` | Eye-tracking for sim games |
 
 <br>
+
+**in the works:** Kubernetes-native QUIC load balancer built on eBPF/XDP
+
 </div>
 
 <br>
