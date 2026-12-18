@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/olexy-labs/.github/main/profile/xy_quad.png" width="260" alt="M. Oleksy Engineering Office logo">
+  <img src="https://raw.githubusercontent.com/olexy-labs/.github/main/profile/xy_glass.png" width="260" alt="M. Oleksy Engineering Office logo">
 </p>
 
 <h3 align="center">M. Oleksy Engineering Office</h3>
