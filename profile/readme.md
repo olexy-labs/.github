@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="xy_glass.png" width="300" alt="M. Oleksy Engineering Office logo">
+  <img src="xy_glass." width="300" alt="M. Oleksy Engineering Office logo">
 </p>
 
 <h3 align="center">M. Oleksy Engineering Office</h3>
